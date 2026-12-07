@@ -10,6 +10,16 @@
       "size": 54485923,
       "games": 1394,
       "releases": 2087
+    },
+    {
+      "id": "x360",
+      "name": "Xbox 360",
+      "description": "Jeux en boîte PAL, USA et Japon (disques uniquement)",
+      "version": "2026.12.07",
+      "url": "https://raw.githubusercontent.com/pythoon70-cyber/collection-catalogues/main/packs/x360.sebpack",
+      "size": 62751471,
+      "games": 1506,
+      "releases": 3240
     }
   ]
 }
